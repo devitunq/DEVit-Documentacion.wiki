@@ -2,7 +2,7 @@
 ## Desarrolladores:
 
 
-* Lucas Christopher Mur.
+* Lucas Christopher Mur Caramés.
 
 * Rodrigo Nahuel Garcia.
 
