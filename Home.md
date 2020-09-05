@@ -1,6 +1,7 @@
 
 ***
-![](https://i.ibb.co/C9QhyWG/devitloog.jpg)
+![](https://i.ibb.co/jGnPDHX/logodevitt-Con-Fondo-Achicado.png)
+
 ***
 
 
