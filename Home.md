@@ -15,4 +15,7 @@
 
 * [Licencia](https://github.com/devitunq/DEVit-Documentacion/wiki/Licencia)
 
+* [Casos de uso](https://github.com/devitunq/DEVit-Documentacion/wiki/Casos-de-uso)
+
+
 
