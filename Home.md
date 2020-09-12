@@ -15,7 +15,17 @@
 
 * [Licencia](https://github.com/devitunq/DEVit-Documentacion/wiki/Licencia)
 
-* [Casos de uso](https://github.com/devitunq/DEVit-Documentacion/wiki/Casos-de-uso)
+* [Casos de uso](https://github.com/devitunq/DEVit-Documentacion/wiki/Prueba-de-concepto)
+
+* [Entregas 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
+
+* [Entregas 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
+
+* [Entregas 2](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-2)
+
+* [Entregas 3](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-3)
+
+* [Entregas 4](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-4)
 
 
 
