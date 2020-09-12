@@ -1,6 +1,6 @@
 
 ***
 
-##  Entrega 2
+##  Proximamente...
 
 ***
