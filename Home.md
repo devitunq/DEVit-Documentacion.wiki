@@ -17,13 +17,13 @@
 
 * [Pruebas de concepto](https://github.com/devitunq/DEVit-Documentacion/wiki/Prueba-de-concepto)
 
-* [Entregas 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
+* [Entrega 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
 
-* [Entregas 2](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-2)
+* [Entrega 2](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-2)
 
-* [Entregas 3](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-3)
+* [Entrega 3](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-3)
 
-* [Entregas 4](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-4)
+* [Entrega 4](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-4)
 
 
 
