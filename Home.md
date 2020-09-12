@@ -17,7 +17,7 @@
 
 * [Casos de uso](https://github.com/devitunq/DEVit-Documentacion/wiki/Prueba-de-concepto)
 
-* [Entregas 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
+* [Pruebas de concepto](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
 
 * [Entregas 1](https://github.com/devitunq/DEVit-Documentacion/wiki/Entrega-1)
 
