@@ -6,6 +6,6 @@
 
 ***
 
-## Enlace del archivo en drive:
+[Google drive de la arquitectura](https://drive.google.com/file/d/1kYBT5qin9qxLKNCS8bULGGygSSOd-CSB/view?usp=sharing)
 
-> https://drive.google.com/file/d/1kYBT5qin9qxLKNCS8bULGGygSSOd-CSB/view?usp=sharing
+
