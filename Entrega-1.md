@@ -25,7 +25,7 @@
 
 **Nuevo nivel:** Nuevo nivel diseñado de dificultad fácil, con mas de un camino, en el cual uno es mejor opcion.
 
-**Jostick:** se utiliza un prototipo de joystick virtual para indicar las instrucciones.
+**Joystick:** se utiliza un prototipo de joystick virtual para indicar las instrucciones.
 
 **Display:** (dependiendo del switch mode indicado):
 
