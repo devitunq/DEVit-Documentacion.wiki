@@ -33,4 +33,4 @@
 
     > En el tablero se podrá borrar instrucciones no deseadas.
 
-**Comentarios:** al resolver el nivel se indica un comentario, hasta el momento hay tres tipos, uno indica que lo hizo mal, y otros dos que indican que lo hizo bien, y si lo pudo haber hecho mejor. 
+**Comentarios:** al resolver el nivel se indica un comentario, hasta el momento hay cuatro tipos, dos indican que no se cumplió el ojetivo, ya sea que acaba de caer al agua o que no llegó a la meta, mientras que los otros dos indican que lo hizo bien, y si lo pudo haber hecho mejor. 
