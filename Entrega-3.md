@@ -8,6 +8,7 @@
 * Visualizar el perfil de usuario.
 * Nuevos desafíos en los niveles.
 * Nuevas funcionalidades de jostick.
+* Nuevo nivel de dificultad Easy.
 
 ***
 
@@ -33,4 +34,5 @@
 
 **Nuevas funcionalidades de jostick:** El jostick dispone de 4 nuevas instrucciones: Abrir puerta, Recolectar llave, Hay puerta, Hay llave.
 
+**Nuevo nivel de dificultad Easy:** Nuevo nivel de dificultad easy, con mas movimientos y tacticas.
 
