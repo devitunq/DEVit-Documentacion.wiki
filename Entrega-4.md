@@ -8,6 +8,7 @@
 * Editor de niveles (niveles creados por usuarios)
 * Categoría de niveles General
 * Niveles de dificultad Medium!
+* Información del nivel
 
 ***
 
@@ -32,4 +33,6 @@
 **Categoría de niveles General:** Categoría de niveles de usuarios
 
 **Niveles de dificultad Medium!:** Nuevos desafíos, if, procedures, recursión, etc.
+
+**Información del nivel:** Cantidad de instrucciones restantes por tablero
 
