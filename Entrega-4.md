@@ -13,7 +13,7 @@
 
 ## Casos de uso.
 
-![Caso de uso individual]TO DO IMAGEN
+![Caso de uso individual](https://i.ibb.co/hZgDrC6/wqrwq.png)
 
 ***
 
